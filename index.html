@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Synth Garden</title><link rel="stylesheet" href="font.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="instrument" aria-label="Synth Garden">
+  <canvas id="garden" aria-label="Цветочный сад"></canvas>
+  <aside class="wing left" aria-label="Голоса и ноты">
+    <div id="voices"></div>
+    <div class="note-buttons" id="keys" aria-label="Ноты"></div>
+    <button class="chip mint" id="seed">PLANT</button>
+    <button class="chip pink" id="reset">RESET</button>
+  </aside>
+  <aside class="wing right" aria-label="Эффекты"><div id="effects"></div></aside>
+  <div class="transport">
+    <button class="chip mint" id="play" aria-label="Начать воспроизведение">PLAY</button>
+    <button class="chip pink" id="stop" aria-label="Остановить звук">STOP</button>
+    <button class="chip blue" id="tempo-button" aria-expanded="false">TEMPO</button>
+    <label class="volume"><span class="sr-only">Громкость</span><input id="volume" aria-label="Громкость" type="range" min="0" max="1" step="0.01" value="0.65"></label>
+    <div class="tempo-panel" id="tempo-panel" hidden><label>Tempo <output id="bpmout">72 BPM</output><input id="bpm" aria-label="Темп" type="range" min="40" max="160" value="72"></label></div>
+  </div>
+  <div class="sr-only" aria-live="polite"><span id="status"></span><span id="audiolevel"></span><span id="plantcount"></span><span id="activecount"></span><span id="freq"></span></div>
+  <canvas id="signal" hidden></canvas>
+</main>
+<script src="script.js"></script>
+</body></html>
